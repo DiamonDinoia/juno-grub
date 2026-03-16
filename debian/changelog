@@ -1,3 +1,13 @@
+juno-grub (0.1.24+local1) unstable; urgency=low
+
+  * Rebased onto upstream 0.1.24 — fsck removal (0.1.22) and 10→5s
+    timeout (0.1.24) are now upstream.
+  * postinst: install the grub config only if not already present (don't
+    clobber a user-modified config on upgrade).
+  * Use debhelper-compat (= 13) in debian/control; drop debian/compat.
+
+ -- Marco Barbone <mbarbone@flatironinstitute.org>  Tue, 25 Aug 2026 12:00:00 +0000
+
 juno-grub (0.1.24) unstable; urgency=low
 
   * Changed timeout from 10 to 5 seconds
