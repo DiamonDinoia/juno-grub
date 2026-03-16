@@ -1,3 +1,15 @@
+juno-grub (0.1.18-2+local1) unstable; urgency=low
+
+  * Rebased onto upstream 0.1.18-2 (retains Juno Tab 4 Wifi support).
+  * Remove fsck.mode=force fsck.repair=yes (ext4 journaling handles crash
+    recovery).
+  * Reduce GRUB_TIMEOUT from 10 to 5.
+  * postinst: install the grub config only if not already present (don't
+    clobber a user-modified config on upgrade).
+  * Use debhelper-compat (= 13) in debian/control; drop debian/compat.
+
+ -- Marco Barbone <mbarbone@flatironinstitute.org>  Thu, 04 Jun 2026 12:00:00 +0000
+
 juno-grub (0.1.18-2) unstable; urgency=low
 
   * Initial support for Juno Tab 4 (Wifi)
