@@ -1,4 +1,4 @@
-juno-grub (0.1.18) unstable; urgency=low
+juno-grub (0.1.18-1) unstable; urgency=low
 
   * Initial support for Juno Tab 4 (Wifi)
 
