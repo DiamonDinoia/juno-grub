@@ -1,8 +1,8 @@
-juno-grub (0.1.18-1) unstable; urgency=low
+juno-grub (0.1.18-2) unstable; urgency=low
 
   * Initial support for Juno Tab 4 (Wifi)
 
- -- Juno <usa@junocomputers.com>  Sat, 23 May 2026 08:01:52 +0000
+ -- Juno <usa@junocomputers.com>  Tue, 26 May 2026 08:01:52 +0000
 
 juno-grub (0.1.16) unstable; urgency=low
 
