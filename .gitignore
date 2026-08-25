@@ -1,0 +1,6 @@
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/juno-grub.substvars
+debian/juno-grub/
+debian/juno-grub.debhelper.log
